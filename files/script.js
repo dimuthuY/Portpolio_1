@@ -1,6 +1,6 @@
 
 var typed = new Typed(".text", {
-    strings: ["Programming" , "Mobile Development" , "Web Development"],
+    strings: [ "Automation Testing" ,"Testing & Bug Hunting" , " Manual Testing & Test Planning"],
     typeSpeed:100,
     backSpeed:100,
     backDelay:1000,
